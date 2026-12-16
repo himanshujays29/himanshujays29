@@ -20,7 +20,7 @@ const BehindTheCode = {
     "Sci-Fi Movies"
   ],
   getCity() {
-    return "Sidhi, Madhya Pradesh, India";
+    return "Mumbai, India";
   },
   ambitions() {
     return "Become a Software Engineer";
